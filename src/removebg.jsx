@@ -99,9 +99,7 @@ export default function RemoveBgPage() {
 
     try {
       // Remove background and get Blob
-      const resultBlob = await removeBackground(file, {
-        apiKey: "u_1APpBtiFjW4cHrE5zX4mB2hGAjKNXIQSBr5F3jnA-iUp2mT2zuAJqHYe1bpYTN"
-      });
+      const resultBlob = await removeBackground(file);
 
       // Create URL from Blob
       const url = URL.createObjectURL(resultBlob);
